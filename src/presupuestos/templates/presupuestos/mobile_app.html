@@ -1491,6 +1491,215 @@
     @keyframes fade {
       from { opacity: 0; }
     }
+
+    /* ==================== DESKTOP / PC RESPONSIVE (>= 900px) ==================== */
+    .desktop-sidebar {
+      display: none;
+    }
+    .desktop-main {
+      min-width: 0;
+    }
+    .desktop-grid-2 {
+      display: block;
+    }
+    .day-groups-grid {
+      display: block;
+    }
+    .desktop-only-btn {
+      display: none;
+    }
+    @media (min-width: 900px) {
+      .android-app:not(.login-mode) {
+        max-width: 1340px;
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        min-height: 100vh;
+        background: #0d0f16;
+        border-left: 1px solid #1b1e2b;
+        border-right: 1px solid #1b1e2b;
+      }
+      .android-app.login-mode {
+        max-width: 460px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .desktop-sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        padding: 24px 16px;
+        background: #0b0d14;
+        border-right: 1px solid #1f2230;
+      }
+      .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        padding: 4px 6px;
+      }
+      .sidebar-cta {
+        width: 100%;
+        height: 44px;
+        border: 0;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        color: #fff;
+        font: 700 13px "Manrope", sans-serif;
+        background: linear-gradient(145deg, #7567f3, #5b4bd8);
+        box-shadow: 0 10px 24px rgba(103, 88, 232, 0.35);
+      }
+      .sidebar-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .sidebar-nav button,
+      .sidebar-tools button {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid transparent;
+        border-radius: 12px;
+        background: transparent;
+        color: #9b9dad;
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-size: 13px;
+        font-weight: 600;
+        text-align: left;
+        transition: background 0.15s ease, color 0.15s ease;
+      }
+      .sidebar-nav button:hover,
+      .sidebar-tools button:hover {
+        background: #151823;
+        color: #f4f3fa;
+      }
+      .sidebar-nav button.active {
+        background: rgba(103, 88, 232, 0.16);
+        border-color: rgba(156, 145, 255, 0.28);
+        color: #ffffff;
+      }
+      .sidebar-nav button.active svg {
+        color: #a99fff;
+      }
+      .sidebar-label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #6d7084;
+        padding: 6px 12px 2px;
+        text-transform: uppercase;
+      }
+      .sidebar-tools {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding-top: 8px;
+        border-top: 1px solid #1c1f2c;
+      }
+      .sidebar-footer {
+        margin-top: auto;
+        padding-top: 12px;
+        border-top: 1px solid #1c1f2c;
+      }
+      .app-header {
+        padding: 18px 28px 12px;
+        min-height: 70px;
+        border-bottom: 1px solid #191c28;
+      }
+      .app-header .hello {
+        display: none;
+      }
+      .desktop-header-title {
+        display: flex;
+        flex-direction: column;
+      }
+      .desktop-header-title span {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .desktop-header-title strong {
+        font: 700 18px "Manrope", sans-serif;
+        color: #f4f3fa;
+      }
+      .budget-selector-pill {
+        max-width: 280px;
+        padding: 9px 14px;
+        font-size: 12px;
+      }
+      .desktop-only-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 9px 13px;
+        border: 1px solid #2a2e40;
+        border-radius: 12px;
+        background: #151821;
+        color: #d9d2ff;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .screen {
+        padding: 20px 28px 48px;
+      }
+      .bottom-nav,
+      .fab {
+        display: none !important;
+      }
+      .desktop-grid-2 {
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+        gap: 22px;
+        align-items: start;
+      }
+      .day-groups-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+        gap: 16px;
+        align-items: start;
+      }
+      .day-groups-grid .day-group {
+        margin-top: 0;
+      }
+      .transactions-card {
+        margin-top: 0;
+      }
+      .categories-card {
+        margin-top: 0;
+      }
+      .sheet-backdrop {
+        align-items: center;
+        padding: 24px;
+      }
+      .bottom-sheet {
+        width: min(100%, 540px);
+        max-height: 86vh;
+        border-radius: 24px;
+        padding: 24px 26px;
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+        border: 1px solid #262a3a;
+        animation: fade 0.18s ease;
+      }
+      .handle {
+        display: none;
+      }
+      .toast-msg {
+        bottom: 28px;
+      }
+    }
+    @media (max-width: 899px) {
+      .desktop-header-title {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2411,7 +2620,9 @@
       const pct = Math.min(100, Math.max(0, Math.round(p.porcentaje_gastado || 0)));
       return `
         ${renderMesSelectorBar(d)}
-        <section class="balance-card">
+        <div class="desktop-grid-2">
+          <div>
+            <section class="balance-card">
           <div class="balance-head">
             <div>
               <span>Balance disponible</span>
@@ -2524,8 +2735,9 @@
             ${tarjDisplay > 0 ? `<span data-switch-tab="Cuentas" style="cursor:pointer;">💳 Tarjeta (${isAbiertoMes ? escapeHtml(mInfo.mes_label) : 'próx.'}): −${money(tarjDisplay)}</span>` : ''}
           </div>
         </section>
+          </div>
 
-        <section class="transactions-card">
+          <section class="transactions-card">
           <div class="section-top">
             <div>
               <span class="overline">ACTIVIDAD RECIENTE · TOCÁ PARA EDITAR</span>
@@ -2540,7 +2752,8 @@
             </div>
           ` : ''}
           ${renderTransactionsHtml(movs)}
-        </section>
+          </section>
+        </div>
       `;
     }
 
@@ -2615,7 +2828,9 @@
             }).join('') : ''}
           </div>
           <div class="date-label">${escapeHtml(isPrestamo && d.prestamo_info && d.prestamo_info.ciclo_actual ? d.prestamo_info.ciclo_actual.nombre : (p ? p.mes_label : ''))} (${filtered.length})</div>
-          ${renderTransactionsByDayHtml(filtered, isPrestamo)}
+          <div class="day-groups-grid">
+            ${renderTransactionsByDayHtml(filtered, isPrestamo)}
+          </div>
           ${(!isPrestamo && d.mes_info && d.mes_info.mes_seleccionado !== 'todos' && (d.mes_info.total_origen_pasa_siguiente > 0 || d.mes_info.total_origen_pasa_subsiguiente > 0)) ? `
             <div class="day-group" style="margin-top:18px;border:1px solid rgba(156,145,255,0.28);border-radius:16px;padding:12px;background:#161824;">
               <span class="overline" style="color:#a99fff;">RESUMEN TARJETA DE ${escapeHtml((d.mes_info.mes_label || '').toUpperCase())}</span>
@@ -2651,7 +2866,8 @@
               <h1>Plan Mes a Mes</h1>
               <p>Simulación amortizando ${money(pi.aporte_habitual)} por mes y financiando el resto al ${pi.tasa_interes || 4.5}%.</p>
             </div>
-            <article class="analytics-card">
+            <article class="analytics-card" style="margin-bottom:0;">
+            <div class="analytics-heading">
               <div class="analytics-heading">
                 <div>
                   <span>Deuda base proyectada</span>
@@ -2703,7 +2919,9 @@
             <h1>Análisis</h1>
             <p>Entendé mejor cómo usás tu dinero en ${escapeHtml(p ? p.nombre : 'este presupuesto')}.</p>
           </div>
-          <article class="analytics-card">
+          <div class="desktop-grid-2">
+          <article class="analytics-card" style="margin-bottom:0;">
+            <div class="analytics-heading">
             <div class="analytics-heading">
               <div>
                 <span>Total gastado</span>
@@ -2743,6 +2961,7 @@
               </div>
             `).join('') : `<div class="empty">Aún no hay gastos registrados en este presupuesto.</div>`}
           </article>
+          </div>
         </section>
       `;
     }
@@ -2768,8 +2987,10 @@
             <small>Efectivo: ${money(cData.saldo_efectivo)} · Bancos/Billeteras: ${money(cData.saldo_transferencia)}</small>
           </div>
 
-          <div class="subheading-row">
-            <h3 class="subheading">🏦 Billeteras, Bancos y Efectivo <small style="color:var(--muted);font-weight:500;font-size:10px;">(⭐ favorita)</small></h3>
+          <div class="desktop-grid-2">
+            <div>
+              <div class="subheading-row" style="margin-top:0;">
+                <h3 class="subheading">🏦 Billeteras, Bancos y Efectivo <small style="color:var(--muted);font-weight:500;font-size:10px;">(⭐ favorita)</small></h3>
             <button type="button" data-open-sheet="transferencia" style="border:0;background:transparent;color:#5dc6ef;font-size:11px;font-weight:700;">
               ⇄ Transferir
             </button>
@@ -2798,9 +3019,11 @@
           <button type="button" class="outline-add" data-open-cuenta-tipo="billetera">
             ${iconSvg('plus', 19)} Agregar billetera o banco
           </button>
+            </div>
 
-          <div class="subheading-row" style="margin-top:26px;">
-            <h3 class="subheading">💳 Tarjetas de Crédito ${d.mes_info && d.mes_info.mes_seleccionado !== 'todos' ? `<small style="color:#a99fff;font-weight:600;font-size:10px;">· ${escapeHtml(d.mes_info.mes_label)}</small>` : ''}</h3>
+            <div>
+              <div class="subheading-row" style="margin-top:0;">
+                <h3 class="subheading">💳 Tarjetas de Crédito ${d.mes_info && d.mes_info.mes_seleccionado !== 'todos' ? `<small style="color:#a99fff;font-weight:600;font-size:10px;">· ${escapeHtml(d.mes_info.mes_label)}</small>` : ''}</h3>
             ${cData.total_tarjeta > 0 ? `<span style="font-size:11px;font-weight:700;color:#f0bd62;">Mes: −${money(cData.total_tarjeta)}</span>` : ''}
           </div>
           <div class="account-list">
@@ -2848,6 +3071,8 @@
           <button type="button" class="outline-add" data-open-cuenta-tipo="tarjeta">
             ${iconSvg('plus', 19)} Agregar tarjeta de crédito
           </button>
+            </div>
+          </div>
         </section>
       `;
     }
@@ -4340,6 +4565,7 @@
       const hasSheet = Boolean(state.sheet) && !state.needsLogin;
       document.documentElement.classList.toggle('sheet-open', hasSheet);
       document.body.classList.toggle('sheet-open', hasSheet);
+      root.classList.toggle('login-mode', Boolean(state.needsLogin));
 
       if (state.needsLogin) {
         root.innerHTML = renderLogin();
@@ -4369,29 +4595,80 @@
       ];
 
       root.innerHTML = `
-        <header class="app-header">
-          <div class="hello">
+        <aside class="desktop-sidebar">
+          <div class="sidebar-brand">
             <div class="avatar">${escapeHtml(u.initials || 'US')}</div>
             <div class="hello-text">
               <span>${getGreeting()}</span>
               <strong>${escapeHtml(u.display_name || 'Usuario')}</strong>
             </div>
           </div>
-          <div class="header-actions">
-            <button type="button" class="budget-selector-pill" data-open-sheet="presupuesto" title="Elegir presupuesto">
-              ${iconSvg('calendar', 14)}
-              <span>${escapeHtml(p ? p.nombre : 'Presupuesto')}</span>
-              ${iconSvg('chevron', 13)}
+
+          <button type="button" class="sidebar-cta" data-open-sheet="menu">
+            ${iconSvg('plus', 18)} Nuevo movimiento
+          </button>
+
+          <nav class="sidebar-nav">
+            ${navItems.map(item => `
+              <button type="button" class="${state.tab === item.label ? 'active' : ''}" data-switch-tab="${item.label}">
+                ${iconSvg(item.icon, 19)}
+                <span>${item.label}</span>
+              </button>
+            `).join('')}
+          </nav>
+
+          <div class="sidebar-tools">
+            <div class="sidebar-label">Herramientas</div>
+            <button type="button" data-open-sheet="resumen_tarjeta">
+              ${iconSvg('card', 18)} <span>Pagar tarjeta</span>
             </button>
-            <button type="button" class="header-icon" id="btnHeaderWeb" aria-label="Versión web completa" title="Abrir vista web clásica">
-              ${iconSvg('more', 20)}
+            <button type="button" data-open-sheet="calculadora_monedas">
+              <span style="width:18px;text-align:center;">💱</span> <span>Calculadora divisas</span>
+            </button>
+            <button type="button" data-open-sheet="editar_presupuesto">
+              ${iconSvg('calendar', 18)} <span>Nuevo presupuesto</span>
             </button>
           </div>
-        </header>
 
-        <main class="screen">
-          ${screenContent}
-        </main>
+          <div class="sidebar-tools sidebar-footer">
+            <button type="button" id="btnSidebarClassicWeb">
+              ${iconSvg('more', 18)} <span>Vista web clásica</span>
+            </button>
+          </div>
+        </aside>
+
+        <div class="desktop-main">
+          <header class="app-header">
+            <div class="hello">
+              <div class="avatar">${escapeHtml(u.initials || 'US')}</div>
+              <div class="hello-text">
+                <span>${getGreeting()}</span>
+                <strong>${escapeHtml(u.display_name || 'Usuario')}</strong>
+              </div>
+            </div>
+            <div class="desktop-header-title">
+              <span>Ga$tos · ${escapeHtml(p ? p.nombre : 'Presupuesto')}</span>
+              <strong>${escapeHtml(state.tab)}</strong>
+            </div>
+            <div class="header-actions">
+              <button type="button" class="desktop-only-btn" data-open-sheet="calculadora_monedas" title="Calculadora de monedas">
+                💱 Divisas
+              </button>
+              <button type="button" class="budget-selector-pill" data-open-sheet="presupuesto" title="Elegir presupuesto">
+                ${iconSvg('calendar', 14)}
+                <span>${escapeHtml(p ? p.nombre : 'Presupuesto')}</span>
+                ${iconSvg('chevron', 13)}
+              </button>
+              <button type="button" class="header-icon" id="btnHeaderWeb" aria-label="Versión web completa" title="Abrir vista web clásica">
+                ${iconSvg('more', 20)}
+              </button>
+            </div>
+          </header>
+
+          <main class="screen">
+            ${screenContent}
+          </main>
+        </div>
 
         <nav class="bottom-nav">
           ${navItems.map(item => `
@@ -4787,6 +5064,9 @@
 
       const btnOpenClassicWeb = document.getElementById('btnOpenClassicWeb');
       if (btnOpenClassicWeb) btnOpenClassicWeb.onclick = openClassic;
+
+      const btnSidebarClassicWeb = document.getElementById('btnSidebarClassicWeb');
+      if (btnSidebarClassicWeb) btnSidebarClassicWeb.onclick = openClassic;
 
       // Eventos dentro de hoja Gasto
       document.querySelectorAll('[data-gasto-metodo]').forEach(btn => {
